@@ -1,0 +1,2 @@
+D:/Github/fixit_provider_api/android/app/.cxx/Debug/1z4d3j47/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/Github/fixit_provider_api/android/app/.cxx/Debug/1z4d3j47/arm64-v8a/CMakeFiles/rebuild_cache.dir

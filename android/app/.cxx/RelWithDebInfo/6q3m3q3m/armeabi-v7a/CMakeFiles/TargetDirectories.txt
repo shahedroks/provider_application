@@ -1,0 +1,2 @@
+D:/Github/fixit_provider_api/android/app/.cxx/RelWithDebInfo/6q3m3q3m/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/Github/fixit_provider_api/android/app/.cxx/RelWithDebInfo/6q3m3q3m/armeabi-v7a/CMakeFiles/rebuild_cache.dir
